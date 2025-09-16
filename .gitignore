@@ -1,0 +1,8 @@
+.venv/
+examples/
+data/
+*.zip
+Q*
+*.csv
+.vscode/
+archive/
